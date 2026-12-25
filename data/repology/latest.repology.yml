@@ -40,3 +40,15 @@
     - GPLv2
   categories:
     - Graphical desktop/Other
+- repo: vaur
+  srcname: keep
+  binname: keep
+  visiblename: keep
+  version: "2.11"
+  origversion: 2.11-1
+  status: newest
+  summary: 'A Meta CLI toolkit : Personal shell command keeper'
+  maintainers:
+    - yvindpettersen@aur
+  licenses:
+    - MIT
